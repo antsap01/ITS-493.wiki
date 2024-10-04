@@ -21,7 +21,7 @@ run this command and then go to another terminal in kali and run this:
 ![image](https://github.com/user-attachments/assets/00fe528f-521b-4301-a5d8-417709a22708)
 
 
-
 ## Scenario 2, the Reverse Tunnel
+
 
 
