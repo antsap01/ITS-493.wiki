@@ -55,6 +55,7 @@ if all is done correctly, you should be able to access content that is on the ta
 
 ![image](https://github.com/user-attachments/assets/b024c0ec-d8c3-45f2-9c99-3aacb0b5a83d)
 
-![image](https://github.com/user-attachments/assets/2ba6cd35-9f7a-4ea2-a3fb-431355630404)
+![image](https://github.com/user-attachments/assets/6fe2b269-e456-44e5-8c92-db81d04af179)
+
 
 
