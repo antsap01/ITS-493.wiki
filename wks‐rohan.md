@@ -10,4 +10,14 @@ once in here, we can now ssh into shadowfx with the loot we found in shadowx.
 
 the user in shadowfx is theoden 
 
+## Server Enumeration
+
+On elrond@wp-rivendell run this command 
+
+![{386E72B0-FF7B-419D-88B4-BD3CAA5B808F}](https://github.com/user-attachments/assets/aa00eabf-6f6d-47cd-99b7-2ad46110aa0b)
+
+this will give you this output 
+
+![{D02DE589-F4DD-4914-B7FE-1EA74468C00C}](https://github.com/user-attachments/assets/a826ca76-7cc1-4067-8d18-9cb5ed8cf2e3)
+
 
